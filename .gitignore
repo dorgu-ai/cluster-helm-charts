@@ -1,0 +1,5 @@
+charts/*/charts/
+charts/*/*.tgz
+umbrella/charts/
+umbrella/*.tgz
+.cr-release-packages/

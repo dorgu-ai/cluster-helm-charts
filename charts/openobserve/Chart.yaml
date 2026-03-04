@@ -1,0 +1,10 @@
+apiVersion: v2
+name: dorgu-openobserve
+description: Dorgu-recommended OpenObserve configuration
+type: application
+version: 0.1.0
+appVersion: "0.60.0"
+dependencies:
+  - name: openobserve
+    version: "0.60.0"
+    repository: "https://charts.openobserve.ai"

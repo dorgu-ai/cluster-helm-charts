@@ -1,0 +1,10 @@
+apiVersion: v2
+name: dorgu-external-secrets
+description: Dorgu-recommended External Secrets Operator configuration
+type: application
+version: 0.1.0
+appVersion: "0.10.7"
+dependencies:
+  - name: external-secrets
+    version: "0.10.7"
+    repository: "https://charts.external-secrets.io"

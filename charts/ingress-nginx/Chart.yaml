@@ -1,0 +1,10 @@
+apiVersion: v2
+name: dorgu-ingress-nginx
+description: Dorgu-recommended ingress-nginx configuration
+type: application
+version: 0.1.0
+appVersion: "4.11.3"
+dependencies:
+  - name: ingress-nginx
+    version: "4.11.3"
+    repository: "https://kubernetes.github.io/ingress-nginx"

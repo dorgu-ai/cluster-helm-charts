@@ -1,0 +1,3 @@
+# Dorgu recommended defaults for cert-manager
+cert-manager:
+  installCRDs: true

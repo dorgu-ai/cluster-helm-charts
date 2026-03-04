@@ -1,0 +1,13 @@
+# Enable/disable components
+cert-manager:
+  enabled: true
+ingress-nginx:
+  enabled: true
+cnpg:
+  enabled: true
+openobserve:
+  enabled: true
+argocd:
+  enabled: true
+external-secrets:
+  enabled: false

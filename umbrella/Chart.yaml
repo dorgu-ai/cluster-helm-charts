@@ -1,0 +1,30 @@
+apiVersion: v2
+name: dorgu-blessed-stack
+description: Dorgu Blessed Stack — complete production-ready Kubernetes platform
+type: application
+version: 0.1.0
+dependencies:
+  - name: dorgu-cert-manager
+    version: "0.1.0"
+    repository: "file://../charts/cert-manager"
+    condition: cert-manager.enabled
+  - name: dorgu-ingress-nginx
+    version: "0.1.0"
+    repository: "file://../charts/ingress-nginx"
+    condition: ingress-nginx.enabled
+  - name: dorgu-cnpg
+    version: "0.1.0"
+    repository: "file://../charts/cnpg"
+    condition: cnpg.enabled
+  - name: dorgu-openobserve
+    version: "0.1.0"
+    repository: "file://../charts/openobserve"
+    condition: openobserve.enabled
+  - name: dorgu-argocd
+    version: "0.1.0"
+    repository: "file://../charts/argocd"
+    condition: argocd.enabled
+  - name: dorgu-external-secrets
+    version: "0.1.0"
+    repository: "file://../charts/external-secrets"
+    condition: external-secrets.enabled
